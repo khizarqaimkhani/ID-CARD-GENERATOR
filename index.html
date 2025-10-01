@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>ID Card Generator</h1>
+            <p>Design your official ID card made with Khizar</p>
+        </div>
+        
+        <div class="form-section">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your full name">
+            </div>
+            
+            <div class="form-group">
+                <label for="fatherName">Father's Name</label>
+                <input type="text" id="fatherName" placeholder="Enter father's name">
+            </div>
+            
+            <div class="form-group">
+                <label for="cnic">CNIC Number</label>
+                <input type="text" id="cnic" placeholder="Enter CNIC number">
+            </div>
+
+            <div class="file-section">
+                <input type="file" id="file" class="file-input" accept="image/*">
+                <label for="file" class="file-label">📷 Choose Your Photo</label>
+            </div>
+
+            <button class="submit-btn" onclick="submit()">Generate ID Card</button>
+
+            <img style="display: none" width="200" height="200" src="" alt="" id="image" />
+
+            <div class="id-card" id="idCard">
+                <div class="id-header">
+                    <h3>OFFICIAL ID CARD</h3>
+                </div>
+                
+                <div class="id-photo">
+                    <img id="cardImage" src="" alt="Photo">
+                </div>
+                
+                <div class="id-info">
+                    <div class="info-row">
+                        <span class="info-label">Full Name:</span>
+                        <span class="info-value" id="cardName">-</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Father's Name:</span>
+                        <span class="info-value" id="cardFatherName">-</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">CNIC Number:</span>
+                        <span class="info-value" id="cardCnic">-</span>
+                    </div>
+                </div>
+                
+                <div class="id-footer">
+                    Verified ID Card • Valid until 2026
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+<script src="app.js"></script>
+</html>
